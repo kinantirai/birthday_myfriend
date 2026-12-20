@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 20th Birthday, Istik Faziah!</title>
+  <meta name="description" content="Halaman ucapan ulang tahun ke-20 untuk Istik Faziah." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FFE4EF'/%3E%3Cpath d='M32 46S15 35 15 24a9 9 0 0 1 17-3 9 9 0 0 1 17 3c0 11-17 22-17 22z' fill='%23F084B5'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="locked-scroll">
+  <!-- Garis progres baca tipis -->
+  <div id="read-progress" class="read-progress" aria-hidden="true"></div>
+  <canvas id="confetti-canvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- ================================================================
+       OPENING GATE ("Are you ready?")
+       ================================================================ -->
+  <section id="opening-screen" class="opening-screen" aria-label="Pembuka ucapan">
+    <div class="opening-card">
+      <div class="opening-lilies">
+        <img src="assets/lily-bouquet.png" alt="Buket bunga lily pink" class="opening-lily-img" />
+        <span class="float-badge fb-left" aria-hidden="true">✦</span>
+        <span class="float-badge fb-right" aria-hidden="true">✦</span>
+      </div>
+      <p id="opening-eyebrow" class="opening-pill">21 . 12 . 2026 · special drop</p>
+      <h1 id="opening-title" class="opening-script">Hai, Istik Faziah!</h1>
+      <p id="opening-subtitle" class="opening-sub">
+        Pake earphone atau gedein volume dikit yaa, terus scroll pelan-pelan sampe paling bawah.
+      </p>
+      <button id="ready-btn" type="button" class="cute-btn cute-btn-pink btn-ready">
+        <span id="ready-btn-text">Are you ready?</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 21s-7-4.5-9.2-8.7C1.2 8.9 3.3 5 6.8 5c2 0 3.6 1.1 5.2 2.9C13.6 6.1 15.2 5 17.2 5c3.5 0 5.6 3.9 4 7.3C19 16.5 12 21 12 21z"/></svg>
+      </button>
+      <p id="opening-hint" class="opening-hint">lagu bakal auto play pas kamu klik ♪</p>
+    </div>
+  </section>
+
+  <!-- ================================================================
+       FULL DESKTOP LANDING PAGE
+       ================================================================ -->
+  <main id="landing-page" class="landing-page hidden" aria-hidden="true">
+
+    <!-- 1. HERO BAND (Full Width Pink Gingham) -->
+    <section class="full-band band-pink-gingham hero-band">
+      <img src="assets/Desain Tanpa Judul (1).png" alt="" class="edge-lily edge-lily-left" aria-hidden="true" />
+      <img src="assets/Desain Tanpa Judul (2).png" alt="" class="edge-lily edge-lily-right" aria-hidden="true" />
+
+      <div class="container hero-grid">
+        <!-- Kiri: Foto Bulat ala Carrd + Stiker imut -->
+        <div class="hero-visual reveal">
+          <div class="hero-frame">
+            <span class="script-top">Happy 20th Birthday</span>
+
+            <div class="hero-photo-ring" id="hero-photo-btn" role="button" tabindex="0" aria-label="Perbesar foto Istik">
+              <img id="hero-photo-img" src="ca897584-505a-4649-b307-71870693a7b0.jpeg" alt="Foto Istik Faziah" />
+            </div>
+
+            <!-- Stiker pita imut di pinggir foto -->
+              <img src="assets/Pita.png" alt="Stiker pita pink" class="cute-bow-sticker" />
+
+            <span class="sticker-tag sticker-left">21 · 12 · 2006</span>
+            <span class="sticker-tag sticker-right">1,5 thn sekost!</span>
+
+            <h2 class="script-bottom">Istik!</h2>
+          </div>
+        </div>
+
+        <!-- Kanan: Copy santai Gen Z + buket lily PNG transparan -->
+        <div class="hero-copy reveal reveal-delay-1">
+          <span class="blue-pill-badge">chapter 20 · unlocked</span>
+          <h1 class="hero-headline">Today is all about <em>Istik Faziah.</em></h1>
+          <p class="hero-desc">
+            Happy 20th birthday buat temen kost paling chill selama 1,5 tahun ini! Scroll pelan-pelan yaa — ada kalender spesial, ID card lucu, catatan stiker, photobox kamera sendiri, sama lilin buat kamu tiup pake suara di paling bawah.
+          </p>
+          <div class="hero-actions">
+            <a href="#kalender-section" class="cute-btn cute-btn-pink">Start scrolling ↓</a>
+            <a href="#photobox" class="cute-btn cute-btn-blue">Langsung Photobox</a>
+          </div>
+          <div class="hero-mini-bouquet">
+            <img src="assets/lily-bouquet.png" alt="Bunga lily pink transparan" />
+            <span class="mini-bouquet-note">pink lily buat kamu ✿</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="pink-strip" aria-hidden="true"></div>
+
+    <!-- 2. ID CARD & KALENDER (2 Kolom rapi di desktop) -->
+    <section id="kalender-section" class="full-band band-heart-bg dual-band">
+      <div class="container dual-grid">
+        <!-- ID Card -->
+        <div class="dual-col reveal">
+          <div class="section-heading left-desktop">
+            <h2 class="script-heading blue-script">Birthday ID</h2>
+            <span class="mini-pink-tag">tap photo to zoom</span>
+          </div>
+
+          <div class="id-card" id="id-card-btn" role="button" tabindex="0" aria-label="Perbesar foto ID card Istik">
+            <div class="id-card-header">
+              <span class="id-mini-star" aria-hidden="true">★</span>
+              <span id="id-code" class="id-code">NO. 21122006</span>
+            </div>
+
+            <div class="id-card-body">
+              <div class="id-photo-wrap">
+                <img id="id-photo-img" src="670297948_18099738017053489_6895673619222858369_n.jpg" alt="Foto ID Card Istik Faziah" />
+              </div>
+
+              <div class="id-info">
+                <div class="id-title">ID Card <span class="id-title-dot" aria-hidden="true">✿</span></div>
+                <dl id="id-fields" class="id-fields"></dl>
+                <div class="id-sign-row">
+                  <span class="id-sign-label">Sign.</span>
+                  <span id="id-signature" class="id-signature">Istik F.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="id-card-footer"></div>
+          </div>
+        </div>
+
+        <!-- Kalender Desember 2026 (21 Desember ditandai!) -->
+        <div class="dual-col reveal reveal-delay-1">
+          <div class="section-heading left-desktop">
+            <h2 class="script-heading pink-script">December</h2>
+            <span id="cal-badge" class="blue-pill-badge">save the date</span>
+          </div>
+
+          <div class="calendar-card">
+            <div class="cal-header">
+              <span id="cal-month-year" class="cal-title">Desember 2026</span>
+              <span class="cal-heart-chip">21 ★ Birthday</span>
+            </div>
+
+            <div class="cal-weekdays" aria-hidden="true">
+              <span>Min</span><span>Sen</span><span>Sel</span><span>Rab</span><span>Kam</span><span>Jum</span><span>Sab</span>
+            </div>
+            <div id="cal-days" class="cal-days" role="grid" aria-label="Kalender Desember 2026"></div>
+
+            <div class="cal-note">
+              <img src="assets/lily-sprig.png" alt="" class="cal-lily-icon" aria-hidden="true" />
+              <div>
+                <strong id="cal-note-title">21 Desember — Hari Istik!</strong>
+                <p id="cal-note-text"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="pink-strip" aria-hidden="true"></div>
+
+    <!-- 3. ABOUT HER & OUR LORE (2 Kolom desktop) -->
+    <section class="full-band band-blue-gingham info-band">
+      <div class="container info-grid">
+        <!-- About Her -->
+        <div class="white-panel reveal">
+          <div class="section-heading">
+            <h2 id="about-title" class="script-heading pink-script">About Her</h2>
+            <span class="heading-star blue-star" aria-hidden="true">✦</span>
+          </div>
+          <dl id="about-rows" class="about-rows"></dl>
+          <div class="thin-divider" aria-hidden="true">
+            <span class="line"></span>
+            <img src="assets/lily-sprig.png" alt="" class="mini-lily-mark" />
+            <span class="line"></span>
+          </div>
+        </div>
+
+        <!-- Our Lore (01–04 Timeline) -->
+        <div class="lore-panel reveal reveal-delay-1">
+          <div class="section-heading">
+            <h2 id="journey-title" class="script-heading blue-script">Our Lore</h2>
+            <span id="journey-badge" class="mini-pink-tag">1,5 thn sekost</span>
+          </div>
+          <p id="journey-intro" class="band-intro"></p>
+          <div id="journey-list" class="journey-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scalloped Pink Heart Lace Ribbon -->
+    <div class="lace-ribbon" aria-hidden="true"></div>
+
+    <!-- 4. 6 LITTLE NOTES DENGAN STIKER IMUT (3 kolom di desktop!) -->
+   <section class="full-band band-white notes-band">
+  <div class="container reveal">
+    <div class="notes-header-row">
+      <div class="section-heading">
+        <h2 class="script-heading pink-script">Little Notes</h2>
+        <span id="notes-tag" class="mini-pink-tag">tap to open</span>
+      </div>
+      <span id="notes-badge" class="blue-pill-badge">6 Little Stickers</span>
+    </div>
+    <div id="notes-grid" class="notes-table"></div>
+    <p id="notes-counter" class="tiny-status" aria-live="polite"></p>
+  </div>
+</section>
+
+    <!-- 5. MINI CHECK-IN LUCU -->
+    <section class="full-band band-soft-pink checkin-band">
+      <div class="container narrow-box reveal">
+        <p id="checkin-question" class="checkin-q"></p>
+        <div id="checkin-options" class="checkin-opts"></div>
+        <p id="checkin-reply" class="checkin-reply hidden" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Scalloped Pink Heart Lace Ribbon -->
+    <div class="lace-ribbon" aria-hidden="true"></div>
+
+    <!-- 6. PHOTOBOX KAMERA SENDIRI (2 Kolom desktop + Preview & Retake Per Slot!) -->
+    <section id="photobox" class="full-band band-blue-gingham photobox-band">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2 id="photobox-title" class="script-heading blue-script">Photobox</h2>
+          <span class="mini-pink-tag">bisa preview &amp; retake per foto</span>
+        </div>
+        <p class="band-intro reveal">
+          Ambil 1 foto dulu, cek hasilnya — kalo kurang oke tinggal klik <strong>Retake</strong> di kotaknya! Semua diproses lokal di browser, jadi aman banget.
+        </p>
+
+        <div class="photobox-layout reveal reveal-delay-1">
+          <!-- Kiri: Kamera + Kontrol + Slot Thumbnail Per Foto -->
+          <div class="photobox-card">
+            <div class="camera-box">
+              <video id="camera-video" autoplay playsinline muted></video>
+              <div id="camera-placeholder" class="camera-placeholder">
+                <img src="assets/lily-sprig.png" alt="" class="cam-lily-icon" aria-hidden="true" />
+                <p>Kamera belum nyala</p>
+                <span>Klik "Nyalakan Kamera" di bawah buat mulai foto!</span>
+              </div>
+              <div id="countdown-overlay" class="countdown-overlay hidden" aria-live="polite"></div>
+              <div id="shot-badge" class="shot-badge hidden"></div>
+              <div id="flash-overlay" class="flash-overlay" aria-hidden="true"></div>
+            </div>
+
+            <div class="pb-row">
+              <div class="pb-group" role="group" aria-label="Mode foto">
+                <button type="button" class="pb-chip active" data-mode="strip3">Strip 3 Foto</button>
+                <button type="button" class="pb-chip" data-mode="single">1 Foto</button>
+              </div>
+              <div class="pb-group" role="group" aria-label="Warna frame">
+                <button type="button" class="pb-swatch active" data-theme="pink" title="Pink Gingham" aria-label="Frame Pink Gingham"></button>
+                <button type="button" class="pb-swatch" data-theme="blue" title="Baby Blue" aria-label="Frame Baby Blue"></button>
+                <button type="button" class="pb-swatch" data-theme="cream" title="Krem" aria-label="Frame Krem"></button>
+              </div>
+            </div>
+
+            <div class="pb-actions">
+              <button type="button" id="start-camera-btn" class="cute-btn cute-btn-pink">Nyalakan Kamera</button>
+              <button type="button" id="snap-btn" class="cute-btn cute-btn-blue hidden">Ambil Foto 1</button>
+              <button type="button" id="stop-camera-btn" class="cute-btn cute-btn-white hidden">Matikan</button>
+            </div>
+            <p id="camera-status" class="tiny-status" aria-live="polite"></p>
+
+            <!-- Slot Preview & Retake Per Foto -->
+            <div id="shots-slots" class="shots-slots" aria-label="Preview foto yang sudah diambil"></div>
+          </div>
+
+          <!-- Kanan: Live Strip Canvas & Simpan PNG -->
+          <aside class="photobox-card strip-panel">
+            <span class="mini-pink-tag">live preview strip</span>
+            <div class="strip-wrap">
+              <canvas id="strip-canvas" width="420" height="900"></canvas>
+              <div id="result-empty" class="result-empty">
+                Foto yang kamu jepret bakal langsung masuk ke strip ini ✿
+              </div>
+            </div>
+            <div class="pb-actions">
+              <button type="button" id="download-strip-btn" class="cute-btn cute-btn-pink hidden">Simpan PNG</button>
+              <button type="button" id="reset-shots-btn" class="cute-btn cute-btn-white hidden">Reset Semua</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div class="lace-ribbon" aria-hidden="true"></div>
+
+    <!-- 7. TIUP LILIN & SURAT (BAGIAN BAWAH) -->
+    <section id="tiup-lilin" class="full-band band-white cake-band">
+      <div class="container narrow-box cake-box">
+        <div class="section-heading reveal">
+          <h2 id="cake-title" class="script-heading pink-script">Make a Wish</h2>
+          <span class="blue-pill-badge">tiup pakai suara</span>
+        </div>
+
+        <p class="band-intro reveal">
+          Doa dulu dalam hati buat umur 20 ini, aktifkan mic, terus tiup ke arah layar. Suratnya baru kebuka begitu semua lilinnya padam.
+        </p>
+
+        <div class="cake-stage reveal">
+          <div id="candles-row" class="candles-row" role="group" aria-label="Lilin ulang tahun"></div>
+
+          <div class="cake-svg-wrap" aria-hidden="true">
+            <svg viewBox="0 0 300 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="150" cy="158" rx="122" ry="12" fill="#FCE5EE"/>
+              <ellipse cx="150" cy="154" rx="112" ry="9" fill="#FFFFFF"/>
+
+              <rect x="52" y="92" width="196" height="60" rx="12" fill="#F8C8DC"/>
+              <path d="M52 122H248V140C248 146.627 242.627 152 236 152H64C57.3726 152 52 146.627 52 140V122Z" fill="#F2AAC8"/>
+              <rect x="52" y="118" width="196" height="7" rx="3.5" fill="#FFFFFF"/>
+
+              <rect x="78" y="40" width="144" height="54" rx="11" fill="#FDE0EC"/>
+              <path d="M78 48C78 41 84 36 92 36H208C216 36 222 41 222 48V55C222 60 213 61 210 56C207 51 199 52 197 61C195 69 183 69 181 59C179 51 169 51 167 63C165 72 152 72 150 60C148 51 138 51 136 62C134 71 120 71 118 59C116 51 106 51 104 60C102 67 91 67 89 58C87 52 80 53 78 57V48Z" fill="#FFFFFF"/>
+              <ellipse cx="150" cy="40" rx="72" ry="9" fill="#FFF9FB"/>
+
+              <path d="M52 98C52 92 57 88 64 88H236C243 88 248 92 248 98V101C248 106 238 106 235 101C232 96 221 96 219 105C217 112 204 112 202 103C200 96 188 96 186 106C184 114 170 114 168 103C166 96 156 96 154 105C152 112 138 112 136 103C134 96 122 96 120 106C118 114 104 114 102 104C100 97 88 97 86 105C84 111 72 111 70 103C68 97 60 97 58 103C56 107 52 106 52 101V98Z" fill="#FFFFFF"/>
+              <circle cx="150" cy="136" r="5" fill="#FFF"/>
+              <circle cx="122" cy="136" r="3" fill="#FFF"/>
+              <circle cx="178" cy="136" r="3" fill="#FFF"/>
+            </svg>
+          </div>
+        </div>
+
+        <div id="mic-meter-wrap" class="mic-meter-wrap hidden" aria-hidden="true">
+          <div class="mic-meter-track">
+            <div id="mic-meter-bar" class="mic-meter-bar"></div>
+          </div>
+          <span class="mic-meter-caption">kekuatan tiupan suara</span>
+        </div>
+
+        <p id="candle-status" class="tiny-status" aria-live="polite"></p>
+
+        <div class="pb-actions">
+          <button type="button" id="mic-blow-btn" class="cute-btn cute-btn-pink">Aktifkan Mic &amp; Tiup</button>
+          <button type="button" id="manual-blow-btn" class="cute-btn cute-btn-blue">Tiup manual</button>
+          <button type="button" id="relight-btn" class="cute-btn cute-btn-white hidden">Nyalain lagi</button>
+        </div>
+
+        <p class="quiet-skip">
+          Tanpa mic? <button type="button" id="skip-to-message-btn" class="text-link">buka surat langsung</button>
+        </p>
+
+        <!-- Ucapan yang muncul SETELAH lilin padam -->
+        <article id="birthday-message" class="letter-box hidden" aria-live="polite">
+          <img src="assets/lily-bouquet.png" alt="" class="letter-lily" aria-hidden="true" />
+          <h3 id="message-heading" class="letter-heading"></h3>
+          <div id="message-body" class="letter-body"></div>
+          <footer class="letter-footer">
+            <p id="message-closing" class="letter-closing"></p>
+            <p id="message-signature" class="letter-signature"></p>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- Footer full width -->
+    <footer class="full-band band-pink-gingham site-footer">
+      <div class="container footer-inner">
+        <span class="footer-pill">made with love for istik faziah · 21.12.2006 – 21.12.2026</span>
+        <button type="button" id="back-to-top-btn" class="text-link footer-top">↑ balik ke atas</button>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Floating music pill -->
+  <button id="music-toggle" class="music-pill hidden" type="button" aria-label="Putar atau jeda lagu" aria-pressed="false">
+    <span class="music-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span id="music-label">Lily Afternoon</span>
+  </button>
+  <audio id="custom-audio" src="assets/birthday-lofi.wav" loop preload="auto"></audio>
+
+  <!-- Modal Zoom Foto -->
+  <div id="photo-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-caption">
+    <div class="modal-inner">
+      <button type="button" id="modal-close-btn" class="modal-close" aria-label="Tutup">&times;</button>
+      <img id="modal-img" src="" alt="" />
+      <p id="modal-caption" class="modal-caption"></p>
+      <p id="modal-note" class="modal-note"></p>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
