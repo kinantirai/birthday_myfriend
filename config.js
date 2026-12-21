@@ -36,7 +36,7 @@ window.BIRTHDAY_CONFIG = {
     {
       src: "ca897584-505a-4649-b307-71870693a7b0.jpeg",
       caption: "Birthday girl energy!",
-      note: "Semoga hari ini jadi hari yang menyenangkan dan penuh hal baik buat kamu.",
+      note: "Have a good day ya! Semoga hari ini menyenangkan.",
     },
     {
       src: "670297948_18099738017053489_6895673619222858369_n.jpg",
@@ -65,7 +65,7 @@ window.BIRTHDAY_CONFIG = {
     highlightDay: 21,
     badge: "save the date",
     noteTitle: "21 Desember — Hari Istik!",
-    noteText: "Resmi masuk chapter 20 nih. Dari 21 Desember 2006 sampe hari ini, terima kasih udah lahir & bikin kost jadi seru banget.",
+    noteText: "Happy 20th birthday! Untung ada kamu di kost, jadi nggak flat-flat amay",
   },
 
   // About Her (santai ala Gen Z)
@@ -75,9 +75,9 @@ window.BIRTHDAY_CONFIG = {
       { label: "Full Name", value: "Istik Faziah (alias Istik)" },
       { label: "Birthday", value: "21 Desember 2006 — welcome to 20!" },
       { label: "Sekost Bareng", value: "1,5 tahun (± 547 hari survive bareng di kost)" },
-      { label: "Vibe", value: "Kalem di luar, ketawanya nular banget di dalem" },
+      { label: "Vibe", value: "Lowkey kalem, highkey asyik" },
       { label: "Fav Aesthetic", value: "Pinky grils" },
-      { label: "Core Memory", value: "Anak ilkom anti miskom & saling ngingetin makan" },
+      { label: "Core Memory", value: "Always komunikasi, sampe ngigo tiap hari" },
     ],
   },
 
@@ -85,31 +85,31 @@ window.BIRTHDAY_CONFIG = {
   journey: {
     title: "Our Lore",
     badge: "1,5 thn sekost",
-    intro: "Nggak kerasa tau-tau udah 1,5 tahun aja kita berbagi atap yang sama. Recap dikit biar lucu:",
+    intro: "Tau-tau udah 1,5 tahun bareng sekost. Flashback dikit:",
     items: [
       {
         num: "01.",
         title: "Awal Kenal",
-        meta: "era masih jaim tipis-tipis",
-        text: "Awalnya masih seperlunya doang, senyum-sapa sopan karena sama-sama masih adaptasi di kost.",
+        meta: "Pas awal-awal masih pada jaim",
+        text: "Dulu masih seperlunya, papasan cuma ngangguk doang. Bikin TikTok bareng aja masih canggung.",
       },
       {
         num: "02.",
         title: "Mulai Nyambung",
-        meta: "era hafal jam rawan laper",
-        text: "Lama-lama malah klop banget. Udah mulai yapping ngalor-ngidul, curhat capek, sampe bahas hal nggak penting.",
+        meta: "Udah nggak jaim lagi kalau urusan laper",
+        text: "Lama-lama nyambung juga. Udah berani yapping panjang, ngeluh capek, sampe bahas hal random",
       },
       {
         num: "03.",
         title: "Safe Space",
         meta: "1,5 tahun jalan",
-        text: "Udah bukan cuma temen sekost biasa sih. Kamu tuh yang bikin suasana kost kerasa nyaman banget buat pulang.",
+        text: "Udah lewat fase temen sekost biasa. Untung aja satu kost sama kamu",
       },
       {
         num: "04.",
         title: "Level 20!",
         meta: "21 desember 2026",
-        text: "Hari ini resmi punya kamu. Slow down bentar, senyum dikit, terus enjoy the day ya!",
+        text: "Happy birthday! Nggak usah buru-buru, nikmatin aja harinya. Have a nice day!",
       },
     ],
   },
@@ -124,28 +124,28 @@ window.BIRTHDAY_CONFIG = {
         sticker: "ribbon",
         label: "Note 01",
         title: "Enak diajak yapping",
-        text: "Mau topik serius atau random nggak jelas, ngobrol sama kamu tuh selalu ngalir aja.",
+        text: "Mau bahas hidup sampe bahas hal gaje, tetep nyambung",
       },
       {
         image: "assets/2.png",
         sticker: "cloud",
         label: "Note 02",
         title: "Zero drama",
-        text: "Kamu tipe yang adem banget, nggak ribet, tapi pedulinya tuh selalu kerasa tulus.",
+        text: "Nggak neko-neko, gampang diajak chill, tapi effort-nya jor-joran (apalagi ke cowok).",
       },
       {
         image: "assets/3.png",
         sticker: "bunny",
         label: "Note 03",
         title: "Kuat banget plis",
-        text: "Kadang keliatan santai aja padahal mungkin lagi capek juga. Keren banget udah sejauh ini!",
+        text: "Kelihatan fine-fine aja, padahal aslinya ya capek juga. Mantap sih masih waras sampe sekarang",
       },
       {
         image: "assets/4.png",
         sticker: "sparkle",
         label: "Note 04",
-        title: "Ketawamu nular",
-        text: "Hal receh di kost aja langsung jadi komedi banget kalo kamu udah mulai ketawa duluan.",
+        title: "Ketawa nya nular",
+        text: "Padahal aslinya nggak lucu-lucu amat, tapi gara-gara kamu duluan yang ketawa jadi ikut ngakak",
       },
       {
         image: "assets/5.png",
@@ -159,7 +159,7 @@ window.BIRTHDAY_CONFIG = {
         sticker: "bow",
         label: "Note 06",
         title: "Semoga makin lancar",
-        text: "Di umur 20 ini semoga semua rencana, kuliah, dan hari-harimu makin dimudahkan.",
+        text: "Semoga di umur 20 ini semua yang lagi kamu kejar dipermudah, kuliah aman, dan hari-hari kamu tetep asyik.",
       },
     ],
   },
@@ -170,15 +170,15 @@ window.BIRTHDAY_CONFIG = {
     options: [
       {
         label: "Capek dikit tapi survive",
-        reply: "Valid banget sih. Makasih udah bertahan sejauh ini ya! Semoga umur 20 jauh lebih chill, tidurnya cukup, dan nggak harus mikul semuanya sendirian.",
+        reply: "Jujur keren banget sih, udah kuat sampai sini aja keren. Semoga umur 20 lebih santai, nggak kurang tidur, dan kalau ada apa-apa nggak usah dipendem sendiri.",
       },
       {
-        label: "Seru banget sih",
-        reply: "Asik, ikut seneng dengernya! Semoga di umur 20 plot twist-nya makin seru lagi, dan kita masih sering ketawa bareng hal receh di kost.",
+        label: "Seru banget jirs",
+        reply: "Mantap, ikut seneng! Semoga umur 20 nanti nggak kehabisan kejutan seru, dan hal-hal gaje di kost masih tetep ada buat bahan ketawa.",
       },
       {
         label: "Rollercoaster banget",
-        reply: "Sama banget kok, emang lagi fase tumbuh aja. Yang penting kamu nggak nyerah dan itu udah worth to celebrate banget hari ini!",
+        reply: "Tenang aja, emang lagi prosesnya aja kok. Yang penting kamu masih stay di jalur, itu aja udah keren buat dirayain hari ini.",
       },
     ],
   },
@@ -204,13 +204,13 @@ window.BIRTHDAY_CONFIG = {
   message: {
     heading: "Happy 20th, Istik!",
     paragraphs: [
-      "Nggak kerasa ya udah 1,5 tahun kita sekost bareng, eh tau-tau kamu udah masuk 20 aja. Dari yang awalnya masih saling sapa tipis-tipis, sekarang udah jadi temen yapping yang bikin kost kerasa jauh lebih hidup.",
-      "Aku jarang banget ngomong gini langsung sih, tapi makasih banget ya udah jadi temen kost yang enak, nggak ribet, dan selalu apa adanya. Punya temen kayak kamu di kost tuh jujur bikin hari-hari biasa jadi nggak sepi.",
-      "Di umur 20 ini, doa aku simpel tapi serius: semoga kamu sehat terus, rezekinya ngalir lancar, semua yang lagi kamu usahain dimudahkan satu-satu, dan dikelilingi orang-orang yang beneran tulus sama kamu.",
-      "Kalo nanti lagi ada hari yang bikin mumet atau capek, jangan dipendem terus ya. Jangan keseringan telat makan, jangan begadang terus juga (plis). At least inget aja, masih ada satu orang di kost yang selalu support dan doain kamu.",
-      "Selamat ulang tahun yang ke-20 ya, Istik Faziah! Enjoy your day, treat yourself yang enak, dan semoga chapter baru ini penuh hal baik buat kamu.",
+      "Nggak kerasa udah 1,5 tahun sekost bareng, eh tau-tau kamu udah kepala dua aja. Dari yang awalnya cuma sapa seperlunya, sekarang jadi temen ngobrolin hal penting sampai yang nggak jelas banget di kost.",
+      "Aku emang jarang banget ngomong gini langsung, tapi makasih ya udah jadi temen kost yang enak, nggak ribet, dan nggak banyak drama. Lumayan kebantu banget sih, kost jadi nggak terlalu sepi karena ada kamu.",
+      "Di umur 20 ini doaku standar aja tapi serius: sehat terus, rezeki aman, kuliah sama semua rencana kamu lancar nggak pakai ribet, dan semoga di umur 20 ini beneran jadian sama si Rava-rava itu deh.",
+      "Kalau lagi capek atau mumet, nggak usah ditahan sendiri terus. Makan jangan telat, begadangnya dikurangin (serius ini). Inget aja di kost masih ada aku kalau kamu butuh tempat cerita.",
+      "Selamat ulang tahun ke-20, Istik Faziah! Nikmatin hari ini, makan yang enak, dan semoga di umur 20 ini semuanya makin gampang dijalanin.",
     ],
-    closing: "Cheers to 20,",
+    closing: "Happy birthday ya,",
     signature: "Teman kostmu",
   },
 };
